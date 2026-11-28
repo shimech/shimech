@@ -8,7 +8,6 @@
 
 <p align="center">
   <a href="https://x.com/k1y0mar0"><img src="https://img.shields.io/badge/X-@k1y0mar0-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
-  <a href="https://atcoder.jp/users/shimech"><img src="https://img.shields.io/badge/AtCoder-shimech-222222?style=flat-square" alt="AtCoder" /></a>
 </p>
 
 ## 🛠 Tech
