@@ -8,6 +8,7 @@
 
 <p align="center">
   <a href="https://x.com/k1y0mar0"><img src="https://img.shields.io/badge/X-@k1y0mar0-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://www.linkedin.com/in/k1y0mar0/"><img src="https://img.shields.io/badge/LinkedIn-k1y0mar0-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
 ## 🛠 Tech
